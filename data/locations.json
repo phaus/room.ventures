@@ -663,5 +663,12 @@
     "lng": 4.8915,
     "rating": 3,
     "url": "/reviews/easyhotel-amsterdam/"
+  },
+  {
+    "title": "Holiday Inn Express Wuppertal (7th Visit)",
+    "lat": 51.255538,
+    "lng": 7.14685,
+    "rating": 3,
+    "url": "/reviews/hotel-wuppertal-7/"
   }
 ]
